@@ -1,0 +1,17 @@
+{
+  "name": "pagina-angel-exitosa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Página Web de Celebración Ángel Exitosa - Renderizada 100% en el Cliente (CSR)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && aws s3 sync dist/ s3://simon-dev-refactor-spa-test --delete"
+  },
+  "devDependencies": {
+    "vite": "^5.4.14"
+  }
+}

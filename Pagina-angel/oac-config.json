@@ -1,0 +1,7 @@
+{
+    "Name": "OAC-S3-Prueba-Angel",
+    "Description": "Acceso para mi Pagina Angel",
+    "SigningProtocol": "sigv4",
+    "SigningBehavior": "always",
+    "OriginAccessControlOriginType": "s3"
+}

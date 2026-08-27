@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Web Ángel Exitosa 🎉 | ¡Celebración Oficial!</title>
+  <meta name="description" content="Página Web oficial conmemorativa de celebración del éxito de Ángel - Renderizada 100% en el Cliente (CSR).">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Canvas de fondo para partículas y efectos de aceleración por GPU -->
+  <canvas id="celebration-canvas"></canvas>
+
+  <!-- Contenedor Raíz SPA / CSR: La aplicación completa se renderiza aquí dinámicamente mediante JavaScript -->
+  <div id="app"></div>
+
+  <!-- Contenedor para notificaciones Toast -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Script del motor Client-Side Rendering (CSR) -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
